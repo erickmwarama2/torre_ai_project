@@ -1,0 +1,160 @@
+.cities-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.cities-header {
+  margin-bottom: 2rem;
+}
+
+.cities-header h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.cities-subtitle {
+  color: #666;
+  font-size: 1rem;
+}
+
+.loading,
+.error,
+.no-cities {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.error {
+  color: #d32f2f;
+}
+
+.cities-list {
+  margin-bottom: 2rem;
+}
+
+.cities-list-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.city-item {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+  color: #333;
+  font-size: 1.1rem;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.city-item:hover {
+  background-color: #f5f5f5;
+  color: #667eea;
+  transform: translateX(4px);
+}
+
+.city-item:last-child {
+  border-bottom: none;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.pagination-button {
+  padding: 0.75rem 1.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  min-width: 100px;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.3);
+}
+
+.pagination-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.pagination-info {
+  padding: 0.75rem 1.5rem;
+  background: #f5f5f5;
+  border-radius: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.pagination-jump {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.pagination-jump label {
+  color: #666;
+  font-weight: 500;
+}
+
+.pagination-jump input {
+  padding: 0.5rem;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  width: 80px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.pagination-jump input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+@media (max-width: 768px) {
+  .cities-container {
+    padding: 1rem;
+  }
+
+  .cities-header h1 {
+    font-size: 2rem;
+  }
+
+  .city-item {
+    padding: 0.875rem 1rem;
+    font-size: 1rem;
+  }
+
+  .pagination {
+    flex-direction: column;
+  }
+
+  .pagination-button {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
